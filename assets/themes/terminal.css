@@ -52,3 +52,4 @@ ul.posts time { color:var(--muted); }
 footer.site .wrap { display:flex; flex-wrap:wrap; justify-content:space-between; gap:.75rem; border-top:1px dashed var(--rule); padding-top:1.25rem; padding-bottom:2.5rem; color:var(--muted); font-size:13px; }
 footer.site .links { display:flex; gap:1.25rem; } footer.site a { text-decoration:none; } footer.site a:hover { color:var(--accent); }
 @media (max-width:560px) { nav { gap:.8rem; } nav a::before { content:""; } ul.posts a { grid-template-columns:2.6rem 1fr; } ul.posts time { grid-column:2; } }
+.arrow { display:none; } .lede em { font-style:inherit; }

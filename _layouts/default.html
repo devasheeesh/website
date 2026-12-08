@@ -8,11 +8,15 @@
   <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  {% if site.theme_name == 'still' %}
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@200..700&family=Geist+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&display=swap" rel="stylesheet">
+  {% else %}
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  {% endif %}
   <link rel="stylesheet" href="{{ '/assets/themes/' | append: site.theme_name | append: '.css' | relative_url }}">
-  {% if site.theme_name == 'field' %}
+  {% if site.theme_name == 'field' or site.theme_name == 'still' %}
   <script>try{var m=localStorage.getItem('mode');if(!m)m=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.mode=m;}catch(e){}</script>
-  <script src="{{ '/assets/js/field.js' | relative_url }}" defer></script>
+  <script src="{{ '/assets/js/' | append: site.theme_name | append: '.js' | relative_url }}" defer></script>
   {% endif %}
 </head>
 <body class="theme-{{ site.theme_name }}">

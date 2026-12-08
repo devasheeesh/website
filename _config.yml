@@ -22,6 +22,6 @@ defaults:
   - scope: { path: "", type: posts }
     values: { layout: post }
 
-# Look and feel: one of field, editorial, terminal, swiss, soft (files in assets/themes/)
-theme_name: field
+# Look and feel: one of still, field, editorial, terminal, swiss, soft (files in assets/themes/)
+theme_name: still
 kicker: Haryana, India · building small AI-enabled things

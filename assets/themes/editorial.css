@@ -54,3 +54,4 @@ ul.posts time { font:400 12px/1 var(--mono); color:var(--muted); text-transform:
 footer.site .wrap { display:flex; flex-wrap:wrap; justify-content:space-between; gap:.75rem; border-top:1px solid var(--rule); padding-top:1.5rem; padding-bottom:3rem; font-size:14px; color:var(--muted); }
 footer.site .links { display:flex; gap:1.25rem; } footer.site a { text-decoration:none; } footer.site a:hover { color:var(--accent); }
 @media (max-width:560px) { ul.posts a { grid-template-columns:2.2rem 1fr; } ul.posts time { grid-column:2; } nav { gap:1rem; } .brand-name { display:none; } main.wrap { padding-top:3.5rem; } }
+.arrow { display:none; } .lede em { font-style:inherit; }

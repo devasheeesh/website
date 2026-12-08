@@ -104,3 +104,4 @@ footer.site .links { display:flex; gap:1.5rem; } footer.site a { text-decoration
 /* fixes */
 .page-head h1 { letter-spacing:-.04em; line-height:1; }
 footer.site .wrap { width:min(calc(100% - 3rem), calc(760px - 3rem)); padding-left:0; padding-right:0; }
+.arrow { display:none; } .lede em { font-style:inherit; }
