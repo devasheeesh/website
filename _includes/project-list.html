@@ -1,17 +1,16 @@
 {% assign projects = site.data.projects %}
 {% if projects and projects.size > 0 %}
-<div class="projects">
-  {% for p in projects limit: include.limit %}
-  <div class="project">
-    <div class="project-head">
-      <h3>{% if p.link %}<a href="{{ p.link }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</h3>
-      {% if p.status %}<span class="pill">{{ p.status }}</span>{% endif %}
+<ul class="list">
+{% for p in projects limit: include.limit %}
+  <li>
+    <div>
+      {% if p.link %}<a href="{{ p.link }}">{{ p.name }}</a>{% else %}<b>{{ p.name }}</b>{% endif %}
+      {% if p.description %}<p>{{ p.description }}</p>{% endif %}
     </div>
-    {% if p.description %}<p>{{ p.description }}</p>{% endif %}
-    {% if p.started %}<span class="since">Since {{ p.started }}</span>{% endif %}
-  </div>
-  {% endfor %}
-</div>
+    {% if p.status %}<span>{{ p.status }}</span>{% endif %}
+  </li>
+{% endfor %}
+</ul>
 {% else %}
-<p class="empty">Projects coming soon.</p>
+<p class="muted">Nothing yet.</p>
 {% endif %}

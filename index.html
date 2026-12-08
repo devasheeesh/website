@@ -1,24 +1,10 @@
 ---
 layout: default
 ---
-<section class="hero">
-  {% if site.kicker %}<p class="kicker">{{ site.kicker }}<span class="clock" aria-live="off"></span></p>{% endif %}
-  <h1><span class="first">Devasheesh</span> <span class="last">Yadav</span><span class="cursor" aria-hidden="true"></span></h1>
-  <p class="lede">I write down what I'm <em>thinking through</em> and share the projects I'm building, mostly small AI-enabled experiments.</p>
-</section>
+<p class="intro">I write down what I'm thinking through and share the projects I'm building.</p>
 
-<section class="block">
-  <div class="block-head">
-    <h2><span class="idx">01</span>Thoughts</h2>
-    <a class="more" href="{{ '/thoughts/' | relative_url }}">All &rarr;</a>
-  </div>
-  {% include post-list.html limit=5 %}
-</section>
+<h2>Thoughts</h2>
+{% include post-list.html limit=10 %}
 
-<section class="block">
-  <div class="block-head">
-    <h2><span class="idx">02</span>Projects</h2>
-    <a class="more" href="{{ '/projects/' | relative_url }}">All &rarr;</a>
-  </div>
-  {% include project-list.html limit=3 %}
-</section>
+<h2>Projects</h2>
+{% include project-list.html %}

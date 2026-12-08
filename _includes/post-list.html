@@ -1,16 +1,9 @@
 {% if site.posts.size > 0 %}
-<ul class="posts">
+<ul class="list">
 {% for post in site.posts limit: include.limit %}
-  {% assign n = site.posts.size | minus: forloop.index0 %}
-  <li>
-    <a href="{{ post.url | relative_url }}">
-      <span class="num">{% if n < 10 %}0{% endif %}{{ n }}</span>
-      <span class="title">{{ post.title }}<span class="arrow" aria-hidden="true">&nbsp;&rarr;</span></span>
-      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%b %Y' }}</time>
-    </a>
-  </li>
+  <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a><span>{{ post.date | date: '%b %Y' }}</span></li>
 {% endfor %}
 </ul>
 {% else %}
-<p class="empty">Nothing here yet. First one soon.</p>
+<p class="muted">Nothing yet.</p>
 {% endif %}

@@ -1,6 +1,6 @@
 # Site settings. Change these and the site updates everywhere.
 title: Devasheesh Yadav
-description: Essays and notes on what I'm building.
+description: Thoughts and the projects I'm building.
 author: Devasheesh Yadav
 url: "https://devasheesh.com"
 lang: en
@@ -22,6 +22,3 @@ defaults:
   - scope: { path: "", type: posts }
     values: { layout: post }
 
-# Look and feel: one of still, field, editorial, terminal, swiss, soft (files in assets/themes/)
-theme_name: still
-kicker: Haryana, India · building small AI-enabled things
