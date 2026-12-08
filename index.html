@@ -1,17 +1,23 @@
 ---
 layout: default
 ---
-<section class="intro">
-  <p>Hi, I'm Devasheesh. I write essays on ideas I'm thinking through and share the projects I'm building, mostly small AI-enabled experiments.</p>
+<section class="hero">
+  <h1>Devasheesh Yadav</h1>
+  <p class="lede">I write essays on ideas I'm working through and share the projects I'm building, mostly small AI-enabled experiments.</p>
 </section>
 
-<section>
-  <h2>Recent essays</h2>
+<section class="block">
+  <div class="block-head">
+    <h2>Essays</h2>
+    {% if site.posts.size > 5 %}<a class="more" href="{{ '/essays/' | relative_url }}">All essays &rarr;</a>{% endif %}
+  </div>
   {% include post-list.html limit=5 %}
-  {% if site.posts.size > 5 %}<p><a href="{{ '/essays/' | relative_url }}">All essays &rarr;</a></p>{% endif %}
 </section>
 
-<section>
-  <h2>Working on</h2>
-  <p>See <a href="{{ '/projects/' | relative_url }}">Projects</a> for what I'm building right now.</p>
+<section class="block">
+  <div class="block-head">
+    <h2>Projects</h2>
+    {% if site.data.projects.size > 3 %}<a class="more" href="{{ '/projects/' | relative_url }}">All projects &rarr;</a>{% endif %}
+  </div>
+  {% include project-list.html limit=3 %}
 </section>

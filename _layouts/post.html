@@ -2,8 +2,15 @@
 layout: default
 ---
 <article>
-  <h1>{{ page.title }}</h1>
-  <p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%-d %B %Y' }}</time></p>
+  <header class="page-head">
+    <a class="back mono" href="{{ '/essays/' | relative_url }}">&larr; Essays</a>
+    <h1>{{ page.title }}</h1>
+    <p class="mono muted">
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%-d %B %Y' }}</time>
+      &middot; {{ content | number_of_words | divided_by: 200 | plus: 1 }} min read
+    </p>
+  </header>
+  <div class="prose">
   {{ content }}
+  </div>
 </article>
-<p class="back"><a href="{{ '/essays/' | relative_url }}">&larr; All essays</a></p>

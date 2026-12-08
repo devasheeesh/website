@@ -1,0 +1,10 @@
+# Your projects, newest first. Copy the example block below, remove the
+# leading "# " from each line, edit it, and commit.
+# status: short word or two, e.g. Building, Live, Paused, Shipped
+# link is optional; delete that line if there's nothing to show yet.
+#
+# - name: Project name
+#   status: Building
+#   started: Dec 2026
+#   description: One or two lines on what it is and who it's for.
+#   link: https://example.com

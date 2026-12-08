@@ -1,50 +1,50 @@
-# devasheesh.com — personal site
+# devasheesh.com
 
-A plain Jekyll site hosted free on GitHub Pages. No build tools needed on your laptop: edit files on github.com and the site rebuilds itself in about a minute.
+A plain Jekyll site hosted free on GitHub Pages. Nothing to install: edit files on github.com (or the GitHub mobile app), commit, and the site updates in 1–2 minutes.
 
-## Write a new essay (2 minutes)
+## Publish an essay
 
-1. On GitHub, open the `_posts` folder and click **Add file → Create new file**.
-2. Name it `YYYY-MM-DD-short-title.md`, for example `2026-12-15-why-i-build-small.md`. The date in the name is the publish date; the rest becomes the URL (`/essays/why-i-build-small/`).
-3. Paste this at the top, then write below it in Markdown:
+1. Open the [`_posts`](_posts) folder → **Add file → Create new file**.
+2. Name it `YYYY-MM-DD-short-title.md`, e.g. `2026-12-15-why-i-build-small.md`.
+   - The date is the publish date. **Use today or earlier**: a future date stays hidden until that day.
+   - The rest becomes the URL: `devasheesh.com/essays/why-i-build-small/`
+3. Start the file with a title block, then write in Markdown:
 
    ```
    ---
    title: Why I build small
    ---
 
-   First paragraph here.
+   First paragraph. A blank line starts a new paragraph.
+
+   ## A subheading
+
+   **bold**, *italic*, [a link](https://example.com)
+
+   > A quote
    ```
-4. Click **Commit changes**. It appears on the home page and under Essays within a minute or two.
+4. **Commit changes**. Done.
 
-Drafts: put the file in a `_drafts` folder instead (create it the first time). Move it to `_posts` when ready.
-Images: upload them to an `assets/img` folder and use `![alt text](/assets/img/photo.jpg)`.
+Edit or delete an essay: open its file in `_posts`, use the pencil or the ⋯ menu → Delete.
+Images: upload to `assets/img/` and write `![description](/assets/img/photo.jpg)`.
 
-## Update projects or about
+## Add a project
 
-Edit `projects.md` or `about.md` on GitHub and commit. Each project is a `###` heading, a status line in *italics*, and a short paragraph.
+Edit [`_data/projects.yml`](_data/projects.yml). Each project is a block like this (newest first):
 
-## Change name, tagline, domain
-
-All in `_config.yml`.
-
-## Files
-
-| File | What it is |
-|---|---|
-| `_posts/` | Essays, one Markdown file each |
-| `projects.md` | Projects page |
-| `about.md` | About page |
-| `index.html` | Home page (intro + recent essays) |
-| `_config.yml` | Site name, description, domain |
-| `assets/style.css` | All the styling |
-| `_layouts/`, `_includes/` | Page templates (rarely touched) |
-| `CNAME` | Your domain, for GitHub Pages |
-
-## Preview locally (optional)
-
+```yaml
+- name: Project name
+  status: Building
+  started: Dec 2026
+  description: One or two lines on what it is and who it's for.
+  link: https://example.com   # optional
 ```
-gem install bundler && bundle install
-bundle exec jekyll serve
-```
-Then open http://localhost:4000.
+
+Indentation matters: keep the two spaces before `status`, `started` and so on.
+
+## Other edits
+
+- About page: `about.md`
+- Home page intro line: `index.html`
+- Site name, tagline, domain: `_config.yml`
+- Look and feel: `assets/style.css`

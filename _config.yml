@@ -16,3 +16,8 @@ exclude:
   - README.md
   - Gemfile
   - Gemfile.lock
+
+# Every essay in _posts uses the essay layout automatically.
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }

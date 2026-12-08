@@ -6,6 +6,6 @@ permalink: /about/
 
 I'm Devasheesh Yadav, based in Haryana, India.
 
-*Placeholder: a few lines on what you do, what you're interested in, and why you write here.*
+This is where I write essays and keep track of the projects I'm building.
 
-**Elsewhere:** [LinkedIn](https://www.linkedin.com/in/devasheesh/) · [GitHub](https://github.com/devasheeesh)
+[LinkedIn](https://www.linkedin.com/in/devasheesh/) · [GitHub](https://github.com/devasheeesh)
