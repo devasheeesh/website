@@ -44,7 +44,7 @@ Indentation matters: keep the two spaces before `status`, `started` and so on.
 
 ## Other edits
 
-- About page: `about.md`
+- Home page text: `index.html`
 - Home page intro line: `index.html`
 - Site name, tagline, domain: `_config.yml`
 - Look and feel: `assets/style.css`
