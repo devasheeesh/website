@@ -1,0 +1,18 @@
+# Site settings. Change these and the site updates everywhere.
+title: Devasheesh Yadav
+description: Essays and notes on what I'm building.
+author: Devasheesh Yadav
+url: "https://devasheesh.com"
+lang: en
+
+# Essays live at /essays/their-title/
+permalink: /essays/:title/
+
+plugins:
+  - jekyll-feed      # RSS feed at /feed.xml
+  - jekyll-seo-tag   # sensible link previews on WhatsApp, X, LinkedIn
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
