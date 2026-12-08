@@ -2,12 +2,12 @@
 
 A plain Jekyll site hosted free on GitHub Pages. Nothing to install: edit files on github.com (or the GitHub mobile app), commit, and the site updates in 1–2 minutes.
 
-## Publish an essay
+## Publish a thought
 
 1. Open the [`_posts`](_posts) folder → **Add file → Create new file**.
 2. Name it `YYYY-MM-DD-short-title.md`, e.g. `2026-12-15-why-i-build-small.md`.
    - The date is the publish date. **Use today or earlier**: a future date stays hidden until that day.
-   - The rest becomes the URL: `devasheesh.com/essays/why-i-build-small/`
+   - The rest becomes the URL: `devasheesh.com/thoughts/why-i-build-small/`
 3. Start the file with a title block, then write in Markdown:
 
    ```
@@ -25,7 +25,7 @@ A plain Jekyll site hosted free on GitHub Pages. Nothing to install: edit files 
    ```
 4. **Commit changes**. Done.
 
-Edit or delete an essay: open its file in `_posts`, use the pencil or the ⋯ menu → Delete.
+Edit or delete a thought: open its file in `_posts`, use the pencil or the ⋯ menu → Delete.
 Images: upload to `assets/img/` and write `![description](/assets/img/photo.jpg)`.
 
 ## Add a project

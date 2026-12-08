@@ -8,7 +8,7 @@
       {% if p.status %}<span class="pill">{{ p.status }}</span>{% endif %}
     </div>
     {% if p.description %}<p>{{ p.description }}</p>{% endif %}
-    {% if p.started %}<span class="mono muted">Since {{ p.started }}</span>{% endif %}
+    {% if p.started %}<span class="since">Since {{ p.started }}</span>{% endif %}
   </div>
   {% endfor %}
 </div>

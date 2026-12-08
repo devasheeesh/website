@@ -5,8 +5,8 @@ author: Devasheesh Yadav
 url: "https://devasheesh.com"
 lang: en
 
-# Essays live at /essays/their-title/
-permalink: /essays/:title/
+# Thoughts live at /thoughts/their-title/
+permalink: /thoughts/:title/
 
 plugins:
   - jekyll-feed      # RSS feed at /feed.xml
@@ -17,7 +17,11 @@ exclude:
   - Gemfile
   - Gemfile.lock
 
-# Every essay in _posts uses the essay layout automatically.
+# Every post in _posts uses the post layout automatically.
 defaults:
   - scope: { path: "", type: posts }
     values: { layout: post }
+
+# Look and feel: one of editorial, terminal, swiss, soft (files in assets/themes/)
+theme_name: editorial
+kicker: Haryana, India · building small AI-enabled things

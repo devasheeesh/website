@@ -3,9 +3,9 @@ layout: default
 ---
 <article>
   <header class="page-head">
-    <a class="back mono" href="{{ '/essays/' | relative_url }}">&larr; Essays</a>
+    <a class="back" href="{{ '/thoughts/' | relative_url }}">&larr; Thoughts</a>
     <h1>{{ page.title }}</h1>
-    <p class="mono muted">
+    <p class="meta">
       <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%-d %B %Y' }}</time>
       &middot; {{ content | number_of_words | divided_by: 200 | plus: 1 }} min read
     </p>
