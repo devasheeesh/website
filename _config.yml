@@ -9,7 +9,6 @@ lang: en
 permalink: /thoughts/:title/
 
 plugins:
-  - jekyll-feed      # RSS feed at /feed.xml
   - jekyll-seo-tag   # sensible link previews on WhatsApp, X, LinkedIn
 
 exclude:
