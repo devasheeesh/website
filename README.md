@@ -47,4 +47,4 @@ Indentation matters: keep the two spaces before `status`, `started` and so on.
 - Home page text: `index.html`
 - Home page intro line: `index.html`
 - Site name, tagline, domain: `_config.yml`
-- Look and feel: `assets/style.css`
+- Look and feel: `_includes/style.css` (inlined into every page for speed)
