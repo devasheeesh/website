@@ -1,0 +1,6 @@
+<figure class="shots">
+<div>
+{% for s in page.shots %}<a href="/assets/projects/{{ s.file }}"><img src="/assets/projects/{{ s.file }}" width="780" height="1560" loading="lazy" decoding="async" alt="{{ s.alt }}"></a>
+{% endfor %}</div>
+<figcaption>Private details are covered.</figcaption>
+</figure>

@@ -1,13 +1,13 @@
-{% assign projects = site.data.projects %}
-{% if projects and projects.size > 0 %}
-<ul class="list">
+{% assign projects = site.projects | sort: "finished", "last" | reverse %}
+{% if projects.size > 0 %}
+<ul class="list projects">
 {% for p in projects limit: include.limit %}
   <li>
     <div>
-      {% if p.link %}<a href="{{ p.link }}">{{ p.name }}</a>{% else %}<b>{{ p.name }}</b>{% endif %}
+      <a href="{{ p.url | relative_url }}">{{ p.title }}</a>
       {% if p.description %}<p>{{ p.description }}</p>{% endif %}
     </div>
-    {% if p.finished %}<span>{{ p.finished | date: "%b %Y" }}</span>{% elsif p.status %}<span>{{ p.status }}</span>{% endif %}
+    {% if p.finished %}<span>{{ p.finished | date: "%-d %b %Y" }}</span>{% elsif p.status %}<span>{{ p.status }}</span>{% endif %}
   </li>
 {% endfor %}
 </ul>

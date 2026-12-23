@@ -8,6 +8,12 @@ lang: en
 # Thoughts live at /thoughts/their-title/
 permalink: /thoughts/:title/
 
+# Projects live at /projects/file-name/
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+
 plugins:
   - jekyll-seo-tag   # sensible link previews on WhatsApp, X, LinkedIn
 
@@ -16,8 +22,9 @@ exclude:
   - Gemfile
   - Gemfile.lock
 
-# Every post in _posts uses the post layout automatically.
+# Posts and projects pick up their layouts automatically.
 defaults:
   - scope: { path: "", type: posts }
     values: { layout: post }
-
+  - scope: { path: "", type: projects }
+    values: { layout: project }
