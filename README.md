@@ -38,6 +38,7 @@ Edit [`_data/projects.yml`](_data/projects.yml). Each project is a block like th
   started: Dec 2026
   description: One or two lines on what it is and who it's for.
   link: https://example.com   # optional
+  finished: 2026-12-15        # optional, shown instead of status
 ```
 
 Indentation matters: keep the two spaces before `status`, `started` and so on.
