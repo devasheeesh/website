@@ -7,7 +7,7 @@
       {% if p.link %}<a href="{{ p.link }}">{{ p.name }}</a>{% else %}<b>{{ p.name }}</b>{% endif %}
       {% if p.description %}<p>{{ p.description }}</p>{% endif %}
     </div>
-    {% if p.status %}<span>{{ p.status }}</span>{% endif %}
+    {% if p.finished %}<span>{{ p.finished | date: "%b %Y" }}</span>{% elsif p.status %}<span>{{ p.status }}</span>{% endif %}
   </li>
 {% endfor %}
 </ul>
