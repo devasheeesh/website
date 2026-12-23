@@ -2,9 +2,15 @@
 title: Running coach for my mother
 finished: 2026-12-15
 description: A Hindi and English training app for her 10 km race. It shows the day's run, and AI reads her Strava screenshot to score it against the plan.
+shots:
+  - { file: running-coach-today.webp, alt: "Today screen: a 20 minute run-walk, in English and Hindi" }
+  - { file: running-coach-log.webp, alt: "Screen for adding a Strava screenshot and a note after the run" }
+  - { file: running-coach-calendar.webp, alt: "Calendar screen with run days, rest days, fasts and festivals" }
 ---
 
 My mother is training for a 10 km race. I built her a coach that opens on one question: what do I do today?
+
+{% include shots.html %}
 
 ## The plan
 

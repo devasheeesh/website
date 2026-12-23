@@ -42,6 +42,8 @@ description: One or two lines for the Projects page.
 The details page, written in Markdown like a thought.
 ```
 
+To show screenshots, put them in `assets/projects/`, list them under `shots:` and add `{% include shots.html %}` where they should appear. See [`running-coach.md`](_projects/running-coach.md).
+
 Projects are listed newest first, with unfinished ones at the top.
 
 ## Other edits
