@@ -30,18 +30,19 @@ Images: upload to `assets/img/` and write `![description](/assets/img/photo.jpg)
 
 ## Add a project
 
-Edit [`_data/projects.yml`](_data/projects.yml). Each project is a block like this (newest first):
+Open the [`_projects`](_projects) folder and create a file such as `my-project.md`. The file name becomes the URL: `devasheesh.com/projects/my-project/`
 
-```yaml
-- name: Project name
-  status: Building
-  started: Dec 2026
-  description: One or two lines on what it is and who it's for.
-  link: https://example.com   # optional
-  finished: 2026-12-15        # optional, shown instead of status
+```
+---
+title: Project name
+finished: 2026-12-15        # shown as 15 Dec 2026; leave it out and use "status: Building" if unfinished
+description: One or two lines for the Projects page.
+---
+
+The details page, written in Markdown like a thought.
 ```
 
-Indentation matters: keep the two spaces before `status`, `started` and so on.
+Projects are listed newest first, with unfinished ones at the top.
 
 ## Other edits
 
